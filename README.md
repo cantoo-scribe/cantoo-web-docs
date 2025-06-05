@@ -202,6 +202,19 @@ declare function login(login: string, password: string): Promise<void>;
 declare function logout(): void;
 ```
 
+## 🎯 Personnalisation de la reconnaissance vocale
+
+### 🚫 Class CSS `cantoo-ignore-vocal-recognition`
+
+Si vous souhaitez gérer manuellement l'insertion du texte reconnu par la dictée vocale dans certains champs de saisie, vous pouvez utiliser la classe CSS `cantoo-ignore-vocal-recognition`.
+
+```html
+<!-- Cet input n'aura pas le bouton de dictée vocale inséré automatiquement -->
+<input type="text" class="cantoo-ignore-vocal-recognition" />
+```
+
+Cette classe empêche l’insertion automatique du bouton de dictée vocale dans l’élément ciblé. Vous pouvez ainsi utiliser les fonctions de l’API `window.Cantoo.speech2text` pour implémenter votre propre logique de traitement, et placer le bouton dans votre barre d’outils ou à l’emplacement de votre choix.
+
 ## ❓ Assistance
 
 Pour toute question ou pour obtenir un nom de projet, veuillez contacter notre équipe Cantoo.
